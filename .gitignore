@@ -1,0 +1,11 @@
+# Ignore the virtual environment sandbox
+venv/
+
+# Ignore the local vector database folder
+chroma_db/
+
+# Ignore your private PDF data files
+data/
+
+# Ignore Mac system junk files
+.DS_Store
